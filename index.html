@@ -67,10 +67,10 @@
         <div class="brand-logo" id="logoAgusSalimSlot"></div>
         <div class="brand-titles">
           <h1>LENTERA KARTINI</h1>
-          <div class="brand-sub">Sistem Asesmen Digital Terpadu<br>GUGUS R.A. KARTINI SEKBIN 1</div>
+          <div class="brand-sub">Sistem Asesmen Digital Terpadu<br>R.A. KARTINI SEKBIN 1</div>
         </div>
       </div>
-      <div class="school-pill">PORTAL UTAMA GUGUS R.A. KARTINI SEKBIN 1</div>
+      <div class="school-pill">PORTAL UTAMA R.A. KARTINI SEKBIN 1</div>
     </div>
 
     <div class="card">
@@ -87,13 +87,13 @@
 
     <div class="dev-footer">
       <strong>Pengelola: M. Didi Amrulloh, S.Pd</strong>
-      NIP 199201212022211001 • GUGUS R.A. KARTINI SEKBIN 1
+      NIP 199201212022211001 • R.A. KARTINI SEKBIN 1
     </div>
   </div>
 
   <div id="superadminScreen" class="hidden">
     <div class="school-header" style="padding:14px">
-      <div class="school-pill" style="margin-bottom:6px">SUPERADMIN • GUGUS R.A. KARTINI SEKBIN 1</div>
+      <div class="school-pill" style="margin-bottom:6px">SUPERADMIN • R.A. KARTINI SEKBIN 1</div>
       <h1 style="font-size:17px;color:#fff;margin:0">M. Didi Amrulloh, S.Pd</h1>
       <div class="brand-sub">Kendali Penuh Sekolah, Database &amp; Generator GitHub</div>
     </div>
@@ -175,7 +175,7 @@
 </div></div>
 
 <script>
-const API_URL = "https://script.google.com/macros/s/AKfycbz5Q6K-QnbDcgI0FsPzhjVfzfGJq1guJO15wz1w12xqnTiAiY7Jknq7E6jDdsz1RFsj/exec";
+const API_URL = "https://script.google.com/macros/s/AKfycbxdEk2RxpZyuMlqhQVC9lHQM9ipC4OybkF4DCMhVNFRh8ermPqsybH5zJxONwktNu0b/exec";
 let superPinCache = "";
 let superState = null;
 
@@ -535,7 +535,7 @@ function buildCleanSchoolHtml(schoolId, namaSekolah) {
         <div class="brand-logo" id="logoAgusSalimSlot"></div>
         <div class="brand-titles">
           <h1>LENTERA KARTINI</h1>
-          <div class="brand-sub">Sistem Asesmen Digital Terpadu<br>GUGUS R.A. KARTINI SEKBIN 1</div>
+          <div class="brand-sub">Sistem Asesmen Digital Terpadu<br>R.A. KARTINI SEKBIN 1</div>
         </div>
       </div>
       <div class="school-pill" id="lblHeaderSekolah">${namaSekolah}</div>
@@ -551,7 +551,7 @@ function buildCleanSchoolHtml(schoolId, namaSekolah) {
       <button class="btn-primary" id="btnStart" onclick="cekSebelumMulai()" disabled>Mulai Mengerjakan →</button>
     </div>
     <div class="card" style="padding:12px"><button class="btn-admin-entry" onclick="bukaModalAdmin()">🔐 Masuk Panel Guru (Kelas 1–6) / Admin Sekolah</button></div>
-    <div class="dev-footer"><strong>Pengelola: M. Didi Amrulloh, S.Pd</strong>NIP 199201212022211001 • GUGUS R.A. KARTINI SEKBIN 1</div>
+    <div class="dev-footer"><strong>Pengelola: M. Didi Amrulloh, S.Pd</strong>NIP 199201212022211001 • R.A. KARTINI SEKBIN 1</div>
   </div>
 
   <div id="examScreen" class="hidden no-select"><div class="exam-topbar"><div class="topbar-row1"><div class="student-badge"><strong id="lblStudentName">Nama Siswa</strong><span id="lblPacketInfo">Paket Soal</span></div><div class="topbar-actions"><span id="timerDisplay" class="timer-pill hidden">⏱ 00:00</span><button type="button" class="icon-btn" onclick="bukaModalGantiNama()">👤</button><button type="button" class="icon-btn grid-icon" onclick="bukaModalNomor()">📋 <span id="badgeGridCount">0/0</span></button><button type="button" class="icon-btn lock-icon" onclick="bukaModalKunci('Keluar dari Ujian','tutup')">🔒</button></div></div><div class="progress-track"><div class="progress-fill" id="progressBar"></div></div><div class="mini-stats"><span class="st-green" id="txtSudah">✔ Sudah dijawab: 0</span><span class="st-red" id="txtBelum">✖ Belum dijawab: 0</span></div></div><div class="question-card" id="questionCard"></div></div>
@@ -591,7 +591,7 @@ function buildCleanSchoolHtml(schoolId, namaSekolah) {
 <div id="modalSalinForum" class="modal-backdrop hidden"><div class="modal-box"><h3 class="modal-title">📥 Salin Soal dari Forum KKG</h3><p class="modal-desc" id="salinForumDesc"></p><input type="hidden" id="salinForumIdShare"><label class="field-label">Target Rombel:</label><select id="salinForumRombel"></select><label class="field-label">Buat Token Baru *</label><input type="text" id="salinForumToken" class="token-input" placeholder="MISAL: MTK6_GUGUS"><div class="modal-actions"><button type="button" class="btn-secondary" onclick="tutupModal('modalSalinForum')">Batal</button><button type="button" class="btn-primary" onclick="eksekusiSalinForum()">Salin</button></div></div></div>
 
 <script>
-const API_URL = "https://script.google.com/macros/s/AKfycbz5Q6K-QnbDcgI0FsPzhjVfzfGJq1guJO15wz1w12xqnTiAiY7Jknq7E6jDdsz1RFsj/exec";
+const API_URL = "https://script.google.com/macros/s/AKfycbxdEk2RxpZyuMlqhQVC9lHQM9ipC4OybkF4DCMhVNFRh8ermPqsybH5zJxONwktNu0b/exec";
 const FIXED_SCHOOL_ID = "${schoolId}";
 let currentSchoolId = FIXED_SCHOOL_ID;
 async function callApi(action, payload = {}) {
